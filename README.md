@@ -1,4 +1,4 @@
-# 4 United Humans — Coming Soon
+# United Humans — Coming Soon
 
 Independent React + Vite site for 4 United Humans.
 

@@ -12,7 +12,7 @@ function App() {
 
       <section className="hero">
         <div className="brand">
-          <img className="logo wide" src="/logos/logo.png" alt="4 United Humans logo" />
+          <img className="logo wide" src="/logos/logo.png" alt="United Humans logo" />
 
         </div>
         <div className="rule"><span>✦</span></div>
@@ -27,7 +27,7 @@ function App() {
       </section>
 
       <footer className="footer">
-        <span>4 United Humans</span>
+        <span>United Humans</span>
         <span className="footer-center">COMING SOON <b>✳</b></span>
         <span>© {new Date().getFullYear()}</span>
       </footer>
