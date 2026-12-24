@@ -359,3 +359,122 @@ h1 {
     transition: none !important;
   }
 }
+
+
+/* United Humans Video Section */
+
+.video-section {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  margin: 55px auto 45px;
+  flex-shrink: 0;
+}
+
+.video-heading {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.video-heading span {
+  color: #719fa2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.video-heading h2 {
+  color: #421b13;
+  font-family: 'EB Garamond', Garamond, Georgia, serif;
+  font-size: clamp(20px, 3vw, 29px);
+  font-weight: 400;
+  margin-top: 12px;
+}
+
+.video-wrapper {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e9e3d4;
+  box-shadow: 0 12px 35px rgba(66, 27, 19, 0.10);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  display: block;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 100%;
+  max-width: none;
+  border: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .video-section {
+    width: 100%;
+    margin: 42px auto 35px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 560px) {
+  .video-section {
+    width: 100%;
+    margin: 35px auto 30px;
+  }
+
+  .video-heading {
+    margin-bottom: 16px;
+  }
+
+  .video-heading h2 {
+    font-size: 21px;
+  }
+
+  .video-heading span {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .video-wrapper {
+    border-radius: 8px;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+
+/* Fix YouTube player on small screens */
+
+@media (max-width: 560px) {
+  .video-section {
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    margin: 35px auto 30px;
+  }
+
+  .video-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .video-wrapper iframe {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+}
+
+
